@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base -->
+    <color name="black_bg">#FF000000</color>
+    <color name="pure_black">#FF000000</color>
+
+    <!-- Neon Green Accent -->
+    <color name="neon_green">#FFB6FF5C</color>
+    <color name="neon_green_dim">#FF7FAF3A</color>
+
+    <!-- Glass Card Backgrounds -->
+    <color name="glass_card_bg">#CC111111</color>
+    <color name="glass_card_bg_light">#B3161616</color>
+    <color name="glass_border">#33B6FF5C</color>
+    <color name="glass_border_subtle">#1AB6FF5C</color>
+
+    <!-- Pill / Badge -->
+    <color name="pill_bg">#331E3A0A</color>
+    <color name="pill_text">#FFB6FF5C</color>
+
+    <!-- Log -->
+    <color name="log_bg">#CC0A0F05</color>
+    <color name="log_text">#FFB6FF5C</color>
+
+    <!-- Text -->
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#FFCCCCCC</color>
+    <color name="text_muted">#FF777777</color>
+    <color name="text_hint">#FF555555</color>
+
+    <!-- Divider -->
+    <color name="divider">#FF222222</color>
+
+    <!-- Button -->
+    <color name="btn_ripple">#22FFFFFF</color>
+</resources>

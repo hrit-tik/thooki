@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ActivityLogger" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/neon_green</item>
+        <item name="colorPrimaryDark">@color/pure_black</item>
+        <item name="colorAccent">@color/neon_green</item>
+        <item name="android:windowBackground">@color/pure_black</item>
+        <item name="android:statusBarColor">@color/pure_black</item>
+        <item name="android:navigationBarColor">@color/pure_black</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
